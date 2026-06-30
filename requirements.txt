@@ -1,0 +1,11 @@
+pyspark==3.5.1
+pandas
+numpy
+matplotlib
+seaborn
+pyarrow
+scikit-learn
+jupyter
+ipykernel
+findspark
+python-dotenv

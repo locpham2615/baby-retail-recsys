@@ -1,0 +1,13 @@
+cat > .gitignore << 'EOF'
+*.zip
+*.parquet
+*.pkl
+*.csv
+feat_tables/
+spark_tmp/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+*.lock
+EOF
